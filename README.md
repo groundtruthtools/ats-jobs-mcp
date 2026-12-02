@@ -1,5 +1,7 @@
 # ats-jobs-mcp: Company Facts
 
+[![groundtruthtools/ats-jobs-mcp MCP server](https://glama.ai/mcp/servers/groundtruthtools/ats-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/groundtruthtools/ats-jobs-mcp)
+
 <!-- mcp-name: io.github.groundtruthtools/ats-jobs-mcp -->
 
 **An MCP server for company data read from the official or original source.**
